@@ -33,4 +33,4 @@ And here's the result:
 This brings optimization and solution of collide issues caused by line segments (from algorithm v1).
 
 And the result is much better:
-![Tilemap collision v2](http://cl.ly/000E232K462O/lp-tilemap-collision-before.jpg)
+![Tilemap collision v2](http://cl.ly/0U2x043y0w1f/lp-tilemap-collision-after.png)
