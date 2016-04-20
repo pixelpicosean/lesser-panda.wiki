@@ -47,6 +47,6 @@ This brings optimization (less bodies) and solves the corner collision issues ca
 Now the collision map looks like this:
 ![Tilemap collision v2](http://cl.ly/0U2x043y0w1f/lp-tilemap-collision-after.png)
 
-## Whats Next of Tilemap Collision
+### Whats Next of Tilemap Collision
 
 The core is finished, but can still be optimized a lot. So I am going to work on that first.
