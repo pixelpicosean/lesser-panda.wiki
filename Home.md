@@ -1,5 +1,6 @@
 ### Welcome to the wiki of LesserPanda!
 
+- [[Getting-Start]]
 - [[Behaviors]]
 
 ## This Week in LesserPanda Development
