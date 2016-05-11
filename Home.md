@@ -9,3 +9,4 @@
 - [[This Week in LesserPanda #1]] - Tilemap collision now available (2016-04-20)
 - [[This Week in LesserPanda #2]] - New actor and behavior design (2016-04-27)
 - [[This Week in LesserPanda #3]] - API document (2016-5-4)
+- [[This Week in LesserPanda #4]] - Improve the `Actor` class (2016-5-11)
