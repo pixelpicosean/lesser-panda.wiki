@@ -12,6 +12,8 @@ while coding AI logic.
 
 ### Steering
 
+![Steering Behavior](./images/lp-steering.png)
+
 The most complex behavior, the `Steering` has landed, come with several
 actions that can be combined to create kinds of moving behaviors. For now
 you have to manually apply steering forces. If you have any ideas to
