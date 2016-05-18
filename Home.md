@@ -10,3 +10,4 @@
 - [[This Week in LesserPanda #2]] - New actor and behavior design (2016-04-27)
 - [[This Week in LesserPanda #3]] - API document (2016-5-4)
 - [[This Week in LesserPanda #4]] - Improve the `Actor` class (2016-5-11)
+- [[This Week in LesserPanda #5]] - Steering behavior (2016-5-18)
