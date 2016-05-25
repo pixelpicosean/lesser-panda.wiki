@@ -11,3 +11,4 @@
 - [[This Week in LesserPanda #3]] - API document (2016-5-4)
 - [[This Week in LesserPanda #4]] - Improve the `Actor` class (2016-5-11)
 - [[This Week in LesserPanda #5]] - Steering behavior (2016-5-18)
+- [[This Week in LesserPanda #6]] - Object pool and Actor reuse (2016-5-25)
