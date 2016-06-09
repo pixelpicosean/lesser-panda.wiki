@@ -8,3 +8,4 @@
 - [[This Week in LesserPanda #4]]
 - [[This Week in LesserPanda #5]]
 - [[This Week in LesserPanda #6]]
+- [[This Week in LesserPanda #7]]
