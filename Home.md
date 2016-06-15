@@ -13,3 +13,4 @@
 - [[This Week in LesserPanda #5]] - Steering behavior (2016-05-18)
 - [[This Week in LesserPanda #6]] - Object pool and Actor reuse (2016-05-25)
 - [[This Week in LesserPanda #7]] - Small updates and prepare for editor (2016-06-09)
+- [[This Week in LesserPanda #8]] - Collision map with holes and Tiled collision editor (2016-06-15)
