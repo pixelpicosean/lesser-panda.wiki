@@ -14,3 +14,4 @@
 - [[This Week in LesserPanda #6]] - Object pool and Actor reuse (2016-05-25)
 - [[This Week in LesserPanda #7]] - Small updates and prepare for editor (2016-06-09)
 - [[This Week in LesserPanda #8]] - Collision map with holes and Tiled collision editor (2016-06-15)
+- [[This Week in LesserPanda #9]] - Basic Tiled object layer support and samples updated (2016-06-22)
