@@ -99,6 +99,11 @@ to load by the engine.
 updating to latest version of LesserPanda. And I decided to make samples
 along with any new features introduced to LesserPanda.
 
+## CLI
+
+Project creating command is finally landed, now you can easily create
+a new project with `lpanda create MyAwesomeGame`.
+
 ## What's Next
 
 More samples yeah! And better support of Tiled object layer. The Tiled editor
