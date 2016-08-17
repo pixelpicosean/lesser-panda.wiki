@@ -15,3 +15,4 @@
 - [[This Week in LesserPanda #7]] - Small updates and prepare for editor (2016-06-09)
 - [[This Week in LesserPanda #8]] - Collision map with holes and Tiled collision editor (2016-06-15)
 - [[This Week in LesserPanda #9]] - Basic Tiled object layer support and samples updated (2016-06-22)
+- [[This Week in LesserPanda #10]] - v0.4.1 stable release (2016-08-17)
