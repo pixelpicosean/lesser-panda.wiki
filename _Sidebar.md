@@ -2,13 +2,13 @@
 
 ## DevLog
 
-- [[Weekly DevLog #1]]
-- [[Weekly DevLog #2]]
-- [[Weekly DevLog #3]]
-- [[Weekly DevLog #4]]
-- [[Weekly DevLog #5]]
-- [[Weekly DevLog #6]]
-- [[Weekly DevLog #7]]
-- [[Weekly DevLog #8]]
-- [[Weekly DevLog #9]]
-- [[Weekly DevLog #10]]
+- [[This Week in LesserPanda #1]]
+- [[This Week in LesserPanda #2]]
+- [[This Week in LesserPanda #3]]
+- [[This Week in LesserPanda #4]]
+- [[This Week in LesserPanda #5]]
+- [[This Week in LesserPanda #6]]
+- [[This Week in LesserPanda #7]]
+- [[This Week in LesserPanda #8]]
+- [[This Week in LesserPanda #9]]
+- [[This Week in LesserPanda #10]]
