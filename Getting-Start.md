@@ -21,7 +21,7 @@ or simply download the [latest snapshot](https://github.com/pixelpicosean/lesser
 
 ### Start the dev server and run the game from your browsers
 
-1. `lpanda server`
+1. `lpanda server` (the default server requires a `ES6` capatable browser, try `lpanda server -es5` if you don't have one)
 2. Open the URL shown in the commandline(usually it'll be [http://localhost:4000](http://localhost:4000)) and you should see "It Works!" in your browser.
 3. Make some changes and save, the browser will automatically reload
 
