@@ -4,30 +4,28 @@
 
 ## What is "Behavior"
 
-In brief a `Behavior` is an isolated block of code that gives an object some abilities like *bounce*, *jump*, *4-way move*. Every behavior works as its own, may or may not combine with others.
+In brief a `Behavior` is an isolated block of code that
+gives an object some abilities like *bounce*, *jump*, *4-way move*.
+Every behavior works as its own, may or may not combine with others.
 
-## The thought
+## Why not pure ECS system
 
-Since `Behavior` looks like classic `Component`, it may also act like `Component`. 
+The pure ECS style can be very performant, systems are
+some pure functions which brings robust logic. The problem is
+that you need to manage entities and components manually, and usually
+such a system is hard to design and code. Which is not even a problem for
+serious projects but takes time and requires higher level skill of developers.
 
-Some kind of ECS have `systems` and treat target as a holder of component runtime data(the pure ECS style), while the others just create component instances for their target objects(the Unity style).
+This kind of thing already exists in LesserPanda, they are called `Systems`.
+They are responsible to the most important parts like "graphics",
+"physics", "timer" and "animation".
 
-### Pure ECS system
+While a behavior can be self-contained, that does not require external steps
+to work, simply call `behave` and you are ready to go.
 
-The pure ECS style can be very performant, its systems are some pure functions which brings robust code. The problem is you need to create systems and add objects with components manually. Also the systems need to be managed during the whole game. This is already supported by LP as `sub-systems`, but may only useful for advanced developers.
+## Read before create a new behavior
 
-### Unity-like components
-
-This is more friendly and supported by almost all the major game engines. My idea of building such a system is inspired by [Stencyl] and [Construct2], both of them have some built-in behaviors which make it possible to create a simple prototype within a few minutes.
-
-### Conclusion
-
-1. Pure ECS for advanced developers and you can create one by hand
-2. Behavior system will be self contained and designed to make life easier
-
-## The design
-
-- Behaviors should inherit from `Behavior` class
-- `Constructor` only accept one parameter, the settings object
--  It should provides some functions as `actions` to be called
-- Behaviors will not be updated at all to make them simpler and more general
+- Behaviors should inherit `Behavior` interface
+- Every behavior should have a **unique** `type` property
+- It may provides some methods as `actions`
+- Enable `canEverTick` or `canFixedTick` of entities to be able to get behavior itself updated
