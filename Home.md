@@ -1,6 +1,6 @@
 ### Welcome to the wiki of LesserPanda!
 
-- [[Getting Start]]
+- [[Getting Started]]
 - [API document](https://pixelpicosean.github.io/lesser-panda/)
 - [[Behaviors]]
 
