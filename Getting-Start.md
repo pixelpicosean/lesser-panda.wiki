@@ -1,4 +1,4 @@
-## Getting Started
+## Getting Start
 
 Make sure you have [Node.js](https://nodejs.org) installed.
 
